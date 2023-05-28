@@ -70,4 +70,8 @@
 ## playerpos
 ![a](https://github.com/akikawaken/images/blob/main/manual_image/manual%20(14).png?raw=true)  
 座席は面倒だからこっちでいっつも代用しちゃうんだけどどうしたらいい?  
+![a](https://github.com/akikawaken/images/blob/main/manual_image/manual%20(15).png?raw=true)
+もちろん2か所設定できます
+## bogiepos
+![a](https://github.com/akikawaken/images/blob/main/manual_image/manual%20(16).png?raw=true)
 # 加筆中だからやる気起きたらやっとく
